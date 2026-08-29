@@ -1,0 +1,14 @@
+services:
+  kirocrew:
+    build: .
+    image: kirocrew-local:latest
+    ports:
+      - "127.0.0.1:5478:5476"
+    volumes:
+      - C:/Users/richard/Projects:/home/kirocrew/projects:Z
+      - kirocrew-home:/home/kirocrew/
+    environment:
+      - KIROCREW_ALLOW_UNSANDBOXED=1
+
+volumes:
+  kirocrew-home:
